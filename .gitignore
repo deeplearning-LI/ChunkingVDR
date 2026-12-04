@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache/
+outputs/
+data/
+datasets/
+models/
+**/training_state.pt
+**/checkpoint-*/
